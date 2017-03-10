@@ -1,0 +1,1 @@
+Nowadays many of customers got short circuit due to iron body power bank, therefore DavineTech make wood power bank, for the safety of their customers. [wood power bank](http://www.davinetech.com/c/wooden-power-bank_0016) also have light weight than other power banks. 
